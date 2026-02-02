@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 29</title>
+    <link rel="stylesheet" href="src/output.css">
+    <link rel="stylesheet" href="src/all.min.css">
+</head>
+<body class="bg-[#25343F]">
+    
+    <div class=" text-center ">
+        <div class="w-125 h-250 mx-auto bg-[#F4F5F7] ">
+            
+            <!-- 1st Screen part start -->
+             <div class="w-full mx-auto pt-[20%] text-center relative" id="screenOne">
+                <img src="assete/bgLogo.png" alt="" class=" absolute left-25 ">
+                <div class=" bg-white absolute top-52.5 w-100 left-13 p-5 text-left">
+                    <h3 class="text-black text-[18px] font-bold ">Phone Number </h3>
+                    <input type="text" placeholder="Number12345" class="w-full h-10 bg-[#F4F5F7] font-medium rounded-[50px]  placeholder:text-gray-500 border-none mt-2 pl-3 outline-none" id="number">
+                    <h3 class="text-black text-[18px] font-bold mt-3">PIN Number</h3>
+                    <input type="password" placeholder="PIN Number" class="w-full h-10 bg-[#F4F5F7] font-medium rounded-[50px]  placeholder:text-gray-500 border-none mt-2 pl-3 outline-none" id="pinNumber">
+                    <button class="w-full h-12.5 bg-blue-500 text-white rounded-lg mt-3" id="loginBtn"> Log In</button>
+                    <p  class=" text-center text-[18px] font-medium rounded-lg mt-7.5 text-white py-3 bg-red-600 hidden" id="errordiv">Error: Something is missing</p>
+                </div>
+             </div>
+            <!-- 1st Screen part end -->
+
+            <!-- 2nd screen part start -->
+             <div class="w-full mx-auto relative pt-12.5 hidden" id="twoScree">
+                <div class="flex justify-baseline items-center">
+                    <div class="flex w-85 justify-baseline pl-5 ">
+                        <img src="assete/logo2.png" alt="" >
+                        <div class="text-left pr-12.5">
+                            <h3 class="text-black text-[18px] font-bold" > <span id="balance">100</span> </h3>
+                            <h4 class="text-black text-[16px] font-medium">Available Balance</h4>
+                        </div>
+                    </div>
+                    <div class="">
+                        <button class="bg-white text-gray-500  px-5 text-[18px] font-medium border-2 border-gray-400  rounded-lg hover:bg-blue-500 hover:text-white duration-500 hover:border-blue-500" id="logoutBtn"> <i class="fa-solid fa-right-from-bracket"></i>Log Out </button>
+                    </div>
+                </div>
+
+                <div class="bg-white absolute top-52.5 w-100 left-13 p-5 text-left">
+
+                    <div class=" text-center py-5 flex gap-10 justify-center">
+                        <button id="addMoneyBtn" class="text-white bg-[#09637E] py-2.5 px-3.75 rounded-2xl border hover:border hover:border-[#09637E] hover:text-[#09637E] duration-500 hover:bg-transparent">Add Money</button>
+                        <button id="cashOutBtn" class="text-white bg-[#982598] py-2.5 px-3.75 rounded-2xl border hover:border hover:border-[#982598] hover:text-[#982598] duration-500 hover:bg-transparent">Cash Out</button>
+                    </div>
+                    <div class="" id="addMoneyBox" >
+                        <h2 class="text-center pb-7.5 text-black text-[22px] font-bold">Add Money</h2>
+                        <h3 class="text-black text-[18px] font-medium ">ADD Money </h3>
+                        <input type="text" placeholder="ADD Money" class="w-full h-10 bg-[#F4F5F7] font-medium rounded-[50px]  placeholder:text-gray-500 border-none mt-2 pl-3 outline-none" id="addMoneyInput">
+
+                        <h3 class="text-black text-[18px] font-medium ">PIN </h3>
+                        <input type="password" placeholder="PIN" class="w-full h-10 bg-[#F4F5F7] font-medium rounded-[50px]  placeholder:text-gray-500 border-none mt-2 pl-3 outline-none" id="addMoneyPin">
+                        
+                        <button class="w-full h-12.5 bg-blue-500 text-white rounded-lg mt-3" id="addMonet"> ADD Money</button>
+                        <p  class=" text-center text-[18px] font-medium rounded-lg mt-7.5 text-white py-3 bg-red-600 hidden" id="adderror">Error: Something is missing</p>
+                    </div>
+
+                    <div class=" hidden" id="cashOutBox">
+                        <h2 class="text-center pb-7.5 text-black text-[22px] font-bold">Cash Money</h2>
+                        <h3 class="text-black text-[18px] font-medium "> Cash Money </h3>
+                        <input type="text" placeholder="Cash Money" class="w-full h-10 bg-[#F4F5F7] font-medium rounded-[50px]  placeholder:text-gray-500 border-none mt-2 pl-3 outline-none" id="cashMoneyinput">
+
+                        <h3 class="text-black text-[18px] font-medium ">PIN </h3>
+                        <input type="password" placeholder="PIN" class="w-full h-10 bg-[#F4F5F7] font-medium rounded-[50px]  placeholder:text-gray-500 border-none mt-2 pl-3 outline-none" id="cashMoneyPin">
+                        <button class="w-full h-12.5 bg-blue-500 text-white rounded-lg mt-3" id="cashOut"> Cash Money</button>
+                        <p  class=" text-center text-[18px] font-medium rounded-lg mt-7.5 text-white py-3 bg-red-600 hidden" id="casherror">Error: Something is missing</p>
+                    </div>
+
+                </div>
+             </div>
+            <!-- 2nd screen part start  -->
+            
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+    <!-- script link part start  -->
+     <script src="js/all.min.js"></script>
+    <script src="js/script.js"></script>
+    <!-- script link part start  -->
+
+</body>
+</html>
